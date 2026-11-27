@@ -1,6 +1,6 @@
 # Build in public: AI agents for banking, fintech & insurance
 
-I'm building RAG systems and AI agents in public for 10 weeks (23 Nov 2026 – 31 Jan 2027).
+I'm building RAG systems and AI agents in public for 10 weeks (27 Nov 2026 – 31 Jan 2027).
 Each day gets a commit, each week ships a project.
 
 ## Projects
@@ -18,7 +18,7 @@ Each day gets a commit, each week ships a project.
 
 | Day | Date | What I did | What I learned |
 | --- | --- | --- | --- |
-| 1 | 24 Nov 2026 | First API call, prompt playground | [fill in] |
+| 1 | 27 Nov 2026 | First API call (KYC question); prompt playground with token counter and effort comparison | LLMs predict the next token, and every input and output token is counted and billed.<br>Newer Claude models dropped `temperature`; `effort` controls how much work the model puts in. Low → medium cost +43% tokens, medium → high only +2%.<br>On a PAN "R. Kumar" vs Aadhaar "Ravi Kumar" test, the verdict was the same 6/6 times ("not automatically, review it"), but the wording changed every run.<br>So KYC needs structured output + fixed rules + human approval, not free-text answers. |
 
 ## Run the playground
 
