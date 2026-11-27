@@ -27,7 +27,7 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 cp .env.example .env      # then paste your API key into .env
 
-python day01_first_call.py
+python app.py
 python playground.py tokens "Know your customer" "अपने ग्राहक को जानें" '{"pan": "ABCDE1234F"}'
 python playground.py compare "A customer's PAN name is 'R. Kumar' but the Aadhaar says 'Ravi Kumar'. Should KYC pass? Explain briefly." --efforts low medium high --runs 2
 python playground.py context --pages 120
@@ -35,4 +35,4 @@ python playground.py context --pages 120
 
 ## Follow along
 
-LinkedIn: [YOUR-LINKEDIN] · X: [YOUR-X]
+LinkedIn: https://www.linkedin.com/in/dilipmore 
